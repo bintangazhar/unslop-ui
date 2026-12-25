@@ -4,7 +4,7 @@ An agent skill that stops coding agents from shipping generic "AI slop" interfac
 
 AI-generated UI tends to add more than it removes: colored accent bars, a paragraph under every field, a badge on every row, nested modals, and a different loading skeleton on every screen. Unslop UI gives coding agents a subtraction-first workflow and ten concrete rules to check before calling UI work finished.
 
-Works with any coding agent that supports Agent Skills, including Claude Code, Codex, Cursor, OpenCode, and others.
+Works with any coding agent that supports Agent Skills, including Claude Code, Codex, Antigravity, OpenCode, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline, and others.
 
 ## Install
 
@@ -20,7 +20,13 @@ Install globally for all projects:
 npx skills add bintangazhar/unslop-ui --global
 ```
 
-Install for every detected agent without prompts:
+Install for specific agents:
+
+```bash
+npx skills add bintangazhar/unslop-ui --agent claude-code codex antigravity opencode cursor
+```
+
+Install for every supported agent without prompts:
 
 ```bash
 npx skills add bintangazhar/unslop-ui --all
